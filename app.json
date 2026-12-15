@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Smart Trash & Recycle Guide",
+    "slug": "smart-trash-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "แอปนี้ต้องการเข้าถึงกล้องเพื่อถ่ายภาพสแกนประเภทขยะและบาร์โค้ด",
+        "NSPhotoLibraryUsageDescription": "แอปนี้ต้องการเข้าถึงคลังรูปภาพเพื่อบันทึกประวัติภาพขยะที่สแกน",
+        "NSPhotoLibraryAddUsageDescription": "แอปนี้ต้องการเข้าถึงคลังรูปภาพเพื่อบันทึกรูปภาพ"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#DCFCE7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.smarttrash.recycleapp",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "แอปนี้ต้องการเข้าถึงกล้องเพื่อถ่ายภาพสแกนขยะและอ่านบาร์โค้ด"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "แอปนี้ต้องการเข้าถึงรูปภาพเพื่อบันทึกรูป",
+          "savePhotosPermission": "แอปนี้ต้องการบันทึกภาพลงคลังรูปภาพ"
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
